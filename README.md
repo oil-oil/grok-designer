@@ -99,3 +99,6 @@ Python 3.11+；可直接运行 scripts/grok-designer，不必全局安装。优�
 首次使用外部服务时，可以在本机配置页亲自填写 Key；已有配置会复用，密钥存入系统凭据库。只为实际使用的外部服务配置；纯本地处理不需要 Key。页面需要 Node.js 22.18+ 与可用的系统凭据服务，业务运行仍使用原依赖。
 
 安装、状态检查、打开页面和带凭据运行的完整入口见[配置说明](references/api-key-setup.md)。页面保存与业务读取已经接通；不把 Key 发进聊天，也不自动迁移旧文件。
+## 延伸阅读
+
+关于让 AI 做出清晰、耐看界面方向的系统整理，见 [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=grok-designer-readme) 的 [《如何使用 AI 做出有高级感的设计》](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=referral&utm_campaign=grok-designer-readme)。
